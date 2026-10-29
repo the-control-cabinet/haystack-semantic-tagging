@@ -1,0 +1,2 @@
+ha_entity,id,dis,tags,equipRef,unit,brick_class
+sensor.boiler_flow_temperature,p_boiler_flow,Boiler Flow Temp,point sensor temp water hot leaving,boiler,°C,Leaving_Hot_Water_Temperature_Sensor
