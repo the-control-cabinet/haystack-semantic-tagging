@@ -1,9 +1,8 @@
-# Semantic Tagging of Home Assistant Points with Project Haystack (and Brick) (Design Stage)
-
+# Semantic Tagging of Home Assistant Points with Project Haystack (and Brick)
 **Giving every plant and zone point a machine-readable meaning, as smart-building platforms do: a site → equipment → point model tagged with Project Haystack markers (equip, point, sensor, temp, water, hot, leaving, …), with an optional Brick mapping. Analytics, FDD and graphics can then find 'the boiler's leaving water temperature' by its tags rather than by entity name.**
 
 [![YouTube](https://img.shields.io/badge/YouTube-The%20Control%20Cabinet-red?logo=youtube)](https://www.youtube.com/channel/UC5Cupmz7vlfcodpCX7k8iuQ)
-[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet/the-control-cabinet)
+[![Portfolio](https://img.shields.io/badge/Portfolio-the--control--cabinet-24292f?logo=github)](https://github.com/the-control-cabinet)
 ![Domain](https://img.shields.io/badge/BMS-semantic%20tagging-blue)
 ![Status](https://img.shields.io/badge/Status-Design%20stage-yellow)
 
